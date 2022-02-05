@@ -1,6 +1,6 @@
 ## ROBOTICS RESOURCES
 ![Robot Monk](https://ganda.com/wp-content/uploads/2017/05/robot-gif-3-1.gif)
-### **Aimed to provide students and hobbyists with all the information they need to get started with robotics concepts and projects!**
+### **Get started with robotics concepts and projects!**
 <br><br>
 Studying robotics is a joy!<br>
 What could be cooler than automating difficult repetitive tasks to make your life easier?<br>
