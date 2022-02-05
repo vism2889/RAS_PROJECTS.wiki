@@ -1,1 +1,1 @@
-Footer for robot docs wiki
+Robots are awesome!
