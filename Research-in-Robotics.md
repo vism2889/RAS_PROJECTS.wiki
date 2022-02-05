@@ -1,9 +1,9 @@
 ## Research Opportunities
 
-## RISS
+#### RISS
 
-## SHREC
+#### SHREC
 
-## Labs / Professors at CMU
+#### Labs / Professors at CMU
 
-## Labs / Professors at the Univerisity of Pittsburgh
+#### Labs / Professors at the Univerisity of Pittsburgh
