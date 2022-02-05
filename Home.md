@@ -9,7 +9,8 @@ Or designing intelligent machines capable of navigating the complex world around
 The resources linked in the pages of this wiki were mostly generated while working on projects as a member of the <br>
 **Pitt Robotics and Automation Society** at the **University of Pittsburgh**.
 <br><br>
-Topics covered include:
+
+Topics covered include: 
 - Algorithms for:
      - Pathplanning
      - Control
@@ -23,4 +24,5 @@ Topics covered include:
      - ROS 
      - Arduino
 - Machine Learning for Robotics
-     - Object detection and tracking
+     - Object detection and tracking 
+|
