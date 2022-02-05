@@ -10,7 +10,7 @@ The resources linked in the pages of this wiki were mostly generated while worki
 **Pitt Robotics and Automation Society** at the **University of Pittsburgh**.
 <br><br>
 
-Topics covered include: 
+## Topics
 - Algorithms for:
      - Pathplanning
      - Control
