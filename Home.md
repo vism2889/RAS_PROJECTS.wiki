@@ -1,4 +1,5 @@
 ## ROBOTICS RESOURCES
+![Robot Monk](https://ganda.com/wp-content/uploads/2017/05/robot-gif-3-1.gif)
 Aimed to provide students and hobbyists with all the information and tools they need to get started with robotics concepts and projects!
 <br>
 The resources linked in the pages of this wiki were mostly generated while working on projects as a member of the <br>
