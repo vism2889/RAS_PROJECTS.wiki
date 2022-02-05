@@ -9,7 +9,7 @@ Or designing intelligent machines capable of navigating the complex world around
 The resources linked in the pages of this wiki were mostly generated while working on projects as a member of the <br>
 **Pitt Robotics and Automation Society** at the **University of Pittsburgh**.
 <br><br>
-
+A good place to begin would be our [Getting Started]() page.<br>
 ## Topics
 - Algorithms for:
      - Pathplanning
