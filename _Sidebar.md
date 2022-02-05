@@ -6,6 +6,7 @@
 [Code Tutorials & Examples](https://github.com/vism2889/RAS_PROJECTS/wiki/Code-Tutorials-&-Examples)<br>
 [MLCV Resources](https://github.com/vism2889/RAS_PROJECTS/wiki/MLCV-Resources)<br>
 [Interview Prep](https://github.com/vism2889/RAS_PROJECTS/wiki/Interview-Preparation)<br>
-[Job Postings](https://github.com/vism2889/RAS_PROJECTS/wiki/Job-Postings)
+[Job Postings](https://github.com/vism2889/RAS_PROJECTS/wiki/Job-Postings)<br>
+[Research Opportunities](https://github.com/vism2889/RAS_PROJECTS/wiki/Research-in-Robotics)
 ## LINKS
 [PITT-RAS](https://www.pittras.org/)<br>
