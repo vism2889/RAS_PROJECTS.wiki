@@ -12,7 +12,7 @@ The resources linked in the pages of this wiki were mostly generated while worki
 A good place to begin would be our [Intro to Robotics](https://github.com/vism2889/RAS_PROJECTS/wiki/Intro-to-Robotics) page.<br>
 ## Topics
 - Algorithms for:
-     - Pathplanning
+     - [Pathplanning](https://github.com/vism2889/RAS_PROJECTS/wiki/Code-Tutorials-&-Examples#path-planning)
      - Control
      - Localization
      - Perception
